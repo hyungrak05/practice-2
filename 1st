@@ -1,0 +1,5 @@
+add 파일
+init
+commit -m "파일이름"
+remote add origin "주소"
+push orgin main
